@@ -19,10 +19,32 @@
 
 <br/>
 
+<!-- Minimalist Focus Cards (Replaces GitHub Stats) -->
+<table>
+  <tr>
+    <td align="center" width="210">
+      <b>Web Engineering</b><br/>
+      <sub>Fast, clean & maintainable web apps</sub>
+    </td>
+    <td align="center" width="210">
+      <b>Applied AI</b><br/>
+      <sub>Computer vision & practical ML</sub>
+    </td>
+    <td align="center" width="210">
+      <b>Automation</b><br/>
+      <sub>Cutting friction in repetitive tasks</sub>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
-<!-- Minimalist Connect Icons -->
+<!-- Call to Action & Connect -->
+<p>
+  <b>Let's connect and build something meaningful.</b><br/>
+  <sub>Open to internships, project collaborations, and discussions on web dev, AI, or automation.</sub>
+</p>
+
 <p>
   <a href="https://linkedin.com/in/yudistira-imam-putra-957426287" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" width="38" alt="LinkedIn" />
@@ -33,4 +55,7 @@
   </a>
 </p>
 
-</div>
+<br/>
+
+<!-- Minimalist Wave Footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,100:38BDF8&height=80&section=footer" width="100%" alt="Footer Wave" />
