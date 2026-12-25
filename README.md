@@ -19,11 +19,6 @@
 
 <br/>
 
-<!-- Transparent GitHub Stats & Streak -->
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=yudisemyu&show_icons=true&hide_border=true&bg_color=00000000&title_color=38BDF8&icon_color=38BDF8&text_color=9CA3AF" height="150" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=yudisemyu&hide_border=true&background=00000000&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&currStreakNum=38BDF8&sideNums=9CA3AF&sideLabels=9CA3AF&dates=6B7280" height="150" alt="GitHub Streak" />
-</p>
 
 <br/>
 
